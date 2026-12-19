@@ -47,5 +47,5 @@ Everything you need to build, validate, and ship A2A-compliant agents at [www.a2
 ## Get Started
 
 1. Build or convert your manifest using the **A2A v1.0 Agent Card Builder** at [www.a2a-registry.org](https://www.a2a-registry.org).
-2. Validate your `/.well-known/agent.json` endpoint with the **Manifest Inspector**.
+2. Validate your `/.well-known/agent-card.json` endpoint with the **Manifest Inspector**.
 3. Submit your agent to the global directory for free and complete **
